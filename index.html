@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Mohamed Salah Alsaied, Computer Science student.">
+  <title>Mohamed Salah Alsaied | Portfolio</title>
+  <style>
+    :root {
+      --ink: #25231f;
+      --gold: #b39a60;
+      --cream: #eee7d5;
+      --paper: #fffefa;
+      --muted: #69665f;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: #f3f1ec; color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif; line-height: 1.65;
+    }
+    .page { width: min(100% - 32px, 980px); margin: 42px auto; }
+    .sheet {
+      background: var(--paper); box-shadow: 0 14px 45px #28231a16;
+      overflow: hidden; border: 1px solid #e7e1d5;
+    }
+    header {
+      min-height: 220px; padding: 42px 48px; background: var(--ink);
+      color: white; display: flex; align-items: center;
+      justify-content: space-between; gap: 28px;
+    }
+    .eyebrow { color: #d6c18b; letter-spacing: 2px; font-size: 12px; font-weight: 700; }
+    h1 { font-size: clamp(27px, 4vw, 42px); line-height: 1.12; margin: 12px 0; }
+    .role { color: #d6c18b; letter-spacing: 1.4px; font-size: 13px; font-weight: 700; }
+    .portrait {
+      width: 150px; height: 150px; object-fit: cover; object-position: center 25%;
+      border: 5px solid #f2eee4; flex: 0 0 auto;
+    }
+    main { padding: 38px 48px 28px; }
+    section { margin: 0 0 27px; }
+    h2 {
+      color: var(--gold); font-size: 14px; letter-spacing: 1.7px;
+      margin: 0 0 9px; text-transform: uppercase;
+    }
+    p { margin: 0; color: #494741; font-size: 15px; }
+    .education-title, .certificate-title { font-weight: 700; color: var(--ink); }
+    .subtle { color: var(--muted); }
+    .certificate {
+      display: block; width: min(100%, 650px); margin: 18px auto 0;
+      border: 1px solid #dedbd4; padding: 5px; background: white;
+    }
+    .contact {
+      background: var(--cream); padding: 20px 24px; display: grid;
+      grid-template-columns: 1fr 1fr; gap: 18px;
+    }
+    .contact-label { display:block; color: #927b48; font-size: 12px; font-weight:700; letter-spacing:1px; }
+    .contact a { color: var(--ink); text-decoration: none; overflow-wrap:anywhere; }
+    .contact a:hover { text-decoration: underline; }
+    footer {
+      background: var(--ink); color: #d6d0c2; text-align: center;
+      padding: 17px; font-size: 12px; letter-spacing: 1.5px;
+    }
+    @media (max-width: 600px) {
+      .page { width: 100%; margin: 0; }
+      .sheet { border: 0; }
+      header { padding: 30px 23px; min-height: 175px; gap: 15px; }
+      .portrait { width: 104px; height: 120px; }
+      main { padding: 30px 23px 22px; }
+      .contact { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: white; }
+      .page { width: 100%; margin: 0; }
+      .sheet { box-shadow: none; border: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="sheet">
+      <header>
+        <div>
+          <div class="eyebrow">PERSONAL PORTFOLIO</div>
+          <h1>MOHAMED SALAH ALSAIED</h1>
+          <div class="role">COMPUTER SCIENCE STUDENT</div>
+        </div>
+        <img class="portrait" src="assets/portrait.jpg" alt="Mohamed Salah Alsaied">
+      </header>
+
+      <main>
+        <section id="about">
+          <h2>About Me</h2>
+          <p>I am Mohamed Salah Alsaied, a Computer Science student interested in technology and continuous learning. I am working on strengthening my computer science fundamentals and developing practical skills step by step.</p>
+        </section>
+
+        <section id="education">
+          <h2>Education</h2>
+          <p class="education-title">Computer Science</p>
+          <p class="subtle">University student · Egypt</p>
+        </section>
+
+        <section id="skills">
+          <h2>Technical Skills</h2>
+          <p>Computer Science fundamentals. Additional programming languages, tools, and technical skills can be added as they are confirmed.</p>
+        </section>
+
+        <section id="certificate">
+          <h2>Certificate</h2>
+          <p class="certificate-title">Computer Hardware Basics</p>
+          <p>Cisco Networking Academy</p>
+          <p>Offered by Innovation University</p>
+          <p class="subtle">Completion date: 05 December 2026</p>
+          <img class="certificate" src="assets/certificate.jpg" alt="Computer Hardware Basics certificate">
+        </section>
+
+        <section id="contact">
+          <h2>Contact</h2>
+          <div class="contact">
+            <div>
+              <span class="contact-label">EMAIL</span>
+              <a href="mailto:mosalah122k@gmail.com">mosalah122k@gmail.com</a>
+            </div>
+            <div>
+              <span class="contact-label">PHONE</span>
+              <a href="tel:01060244200">01060244200</a>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>MOHAMED SALAH ALSAIED &nbsp; | &nbsp; PORTFOLIO</footer>
+    </div>
+  </div>
+</body>
+</html>
